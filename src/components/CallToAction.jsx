@@ -21,7 +21,7 @@ const CallToAction = () => {
   ];
 
   return (
-    <section className="section-padding relative overflow-hidden">
+    <section id="contact" className="section-padding relative overflow-hidden">
       {/* Earth from orbit background */}
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-gradient-to-br from-blue-900/30 via-space-dark to-green-900/20">

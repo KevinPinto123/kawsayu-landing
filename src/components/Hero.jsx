@@ -1,30 +1,35 @@
 import { motion } from 'framer-motion';
 import { Calculator, Play } from 'lucide-react';
+import { useLanguage } from '../contexts/LanguageContext';
+import { translations } from '../utils/translations';
 
 const Hero = () => {
+  const { language } = useLanguage();
+  const t = translations[language];
+
   const metrics = [
     {
       value: "75%",
-      label: "Reducción de Costos",
+      label: t.hero.metrics.costReduction,
       color: "text-neon-green",
       border: "border-neon-green/50"
     },
     {
       value: "33-56",
-      label: "días ciclo cultivo",
+      label: t.hero.metrics.cycleDays,
       color: "text-neon-cyan",
       border: "border-neon-cyan/50"
     },
     {
       value: "95%",
-      label: "Tasa de Éxito validado NASA",
+      label: t.hero.metrics.successRate,
       color: "text-neon-purple",
       border: "border-neon-purple/50"
     }
   ];
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background with space station interior */}
       <div className="absolute inset-0 bg-gradient-to-br from-space-dark via-purple-900/20 to-cyan-900/20">
         <div className="absolute inset-0 opacity-30" style={{
@@ -64,10 +69,10 @@ const Hero = () => {
             transition={{ duration: 0.8 }}
             className="text-5xl md:text-7xl font-bold font-space mb-6"
           >
-            <span className="gradient-text">KAWSAYU</span>
+            <span className="gradient-text">{t.hero.title}</span>
             <br />
             <span className="text-white text-4xl md:text-5xl">
-              Agricultura Sostenible en Órbita
+              {t.hero.subtitle}
             </span>
           </motion.h1>
 
@@ -76,10 +81,31 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-xl md:text-2xl text-gray-300 mb-12 max-w-4xl mx-auto"
+            className="text-xl md:text-2xl text-gray-300 mb-8 max-w-4xl mx-auto"
           >
-            Reduciendo costos de misión en <span className="text-neon-green font-bold">$28M+</span> mientras alimentamos el futuro espacial
+            {t.hero.description}
           </motion.p>
+
+          {/* Key Achievement Highlights */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.3 }}
+            className="flex flex-wrap justify-center gap-6 mb-12 text-sm"
+          >
+            <div className="flex items-center gap-2 text-neon-green">
+              <div className="w-2 h-2 bg-neon-green rounded-full animate-pulse"></div>
+              <span>NASA Validated Technology</span>
+            </div>
+            <div className="flex items-center gap-2 text-neon-cyan">
+              <div className="w-2 h-2 bg-neon-cyan rounded-full animate-pulse"></div>
+              <span>ISS Compatible Design</span>
+            </div>
+            <div className="flex items-center gap-2 text-neon-purple">
+              <div className="w-2 h-2 bg-neon-purple rounded-full animate-pulse"></div>
+              <span>Mars Mission Ready</span>
+            </div>
+          </motion.div>
 
           {/* CTA Buttons */}
           <motion.div
@@ -90,11 +116,11 @@ const Hero = () => {
           >
             <button className="btn-primary flex items-center gap-3 text-lg">
               <Play size={20} />
-              Ver Demo Interactiva
+              {t.hero.ctaPrimary}
             </button>
             <button className="btn-secondary flex items-center gap-3 text-lg">
               <Calculator size={20} />
-              Calculadora ROI
+              {t.hero.ctaSecondary}
             </button>
           </motion.div>
 

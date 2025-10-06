@@ -4,13 +4,14 @@ import { Github, Linkedin, Twitter, FileText, Mail } from 'lucide-react';
 const Footer = () => {
   const links = {
     resources: [
-      { name: "Documentación Técnica", href: "#", icon: FileText },
-      { name: "Business Model Canvas", href: "#" },
-      { name: "Research Papers", href: "#" },
-      { name: "GitHub Repository", href: "#", icon: Github }
+      { name: "Technical Documentation", href: "https://drive.google.com/drive/folders/1lBBiadUGC-EFJjHtb7sOoE9FULgoqiT0", icon: FileText },
+      { name: "3D Models & Simulations", href: "https://drive.google.com/drive/folders/1P_T7AUmxeD_8cW5O6nsgM5zSdiD6SgZX" },
+      { name: "Business Model Canvas", href: "https://drive.google.com/drive/folders/1lBBiadUGC-EFJjHtb7sOoE9FULgoqiT0" },
+      { name: "Research Papers", href: "https://drive.google.com/drive/folders/1lBBiadUGC-EFJjHtb7sOoE9FULgoqiT0" }
     ],
     contact: [
-      { name: "info@kawsayu.space", href: "mailto:info@kawsayu.space", icon: Mail },
+      { name: "kevin.pinto.a@uni.pe", href: "mailto:kevin.pinto.a@uni.pe?subject=KAWSAYU%20Inquiry%20-%20NASA%20Space%20Apps%20Challenge", icon: Mail },
+      { name: "+51 925120944", href: "https://wa.me/51925120944?text=Hola,%20tengo%20una%20consulta%20sobre%20KAWSAYU" },
       { name: "/company/kawsayu", href: "#", icon: Linkedin },
       { name: "@kawsayu_space", href: "#", icon: Twitter }
     ],

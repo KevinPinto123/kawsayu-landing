@@ -42,7 +42,7 @@ const Problem = () => {
   ];
 
   return (
-    <section className="section-padding bg-gradient-to-b from-space-dark to-gray-900">
+    <section id="problem" className="section-padding bg-gradient-to-b from-space-dark to-gray-900">
       <div className="container-max">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -102,18 +102,40 @@ const Problem = () => {
           whileInView={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="max-w-4xl mx-auto"
+          className="max-w-4xl mx-auto mb-16"
         >
           <div className="glass-card p-8 border-neon-green/50 shadow-lg shadow-neon-green/20">
             <div className="text-center">
               <div className="text-6xl text-neon-green/30 mb-4">"</div>
               <blockquote className="text-2xl md:text-3xl font-medium text-white mb-6 italic">
-                Food is the #1 logistical challenge for deep space missions
+                Food production is the #1 unsolved logistical challenge for sustainable deep space exploration
               </blockquote>
               <cite className="text-neon-green font-semibold">
                 — NASA Mars Mission Planning Division
               </cite>
             </div>
+          </div>
+        </motion.div>
+
+        {/* Critical Mission Statistics */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          viewport={{ once: true }}
+          className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto"
+        >
+          <div className="text-center glass-card p-6 bg-red-500/5 border-red-500/30 hover:scale-105 transition-transform">
+            <div className="text-4xl font-bold text-red-400 mb-2 font-mono">$50B+</div>
+            <p className="text-gray-300 text-sm">Estimated total cost for Mars mission food logistics using current methods</p>
+          </div>
+          <div className="text-center glass-card p-6 bg-orange-500/5 border-orange-500/30 hover:scale-105 transition-transform">
+            <div className="text-4xl font-bold text-orange-400 mb-2 font-mono">900+</div>
+            <p className="text-gray-300 text-sm">Days journey to Mars - impossible to carry all required food from Earth</p>
+          </div>
+          <div className="text-center glass-card p-6 bg-yellow-500/5 border-yellow-500/30 hover:scale-105 transition-transform">
+            <div className="text-4xl font-bold text-yellow-400 mb-2 font-mono">0%</div>
+            <p className="text-gray-300 text-sm">Current food self-sufficiency capability in deep space missions</p>
           </div>
         </motion.div>
       </div>

@@ -38,7 +38,7 @@ const MicrogravityBenefits = () => {
   ];
 
   return (
-    <section className="section-padding relative overflow-hidden">
+    <section id="benefits" className="section-padding relative overflow-hidden">
       {/* Animated background particles */}
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-gradient-to-br from-purple-900/20 via-space-dark to-cyan-900/20">

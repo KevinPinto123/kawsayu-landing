@@ -1,6 +1,9 @@
+import { LanguageProvider } from './contexts/LanguageContext';
+import Navigation from './components/Navigation';
 import Hero from './components/Hero';
 import Problem from './components/Problem';
 import Solution from './components/Solution';
+import Simulations3D from './components/Simulations3D';
 import ScientificValidation from './components/ScientificValidation';
 import EconomicCalculator from './components/EconomicCalculator';
 import TechProcess from './components/TechProcess';
@@ -13,20 +16,24 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <div className="min-h-screen bg-space-dark">
-      <Hero />
-      <Problem />
-      <Solution />
-      <ScientificValidation />
-      <EconomicCalculator />
-      <TechProcess />
-      <LiveDashboard />
-      <MicrogravityBenefits />
-      <Roadmap />
-      <Team />
-      <CallToAction />
-      <Footer />
-    </div>
+    <LanguageProvider>
+      <div className="min-h-screen bg-space-dark">
+        <Navigation />
+        <Hero />
+        <Problem />
+        <Solution />
+        <Simulations3D />
+        <ScientificValidation />
+        <EconomicCalculator />
+        <TechProcess />
+        <LiveDashboard />
+        <MicrogravityBenefits />
+        <Roadmap />
+        <Team />
+        <CallToAction />
+        <Footer />
+      </div>
+    </LanguageProvider>
   );
 }
 

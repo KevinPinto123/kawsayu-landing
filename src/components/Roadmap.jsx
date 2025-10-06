@@ -84,7 +84,7 @@ const Roadmap = () => {
   ];
 
   return (
-    <section className="section-padding bg-gradient-to-b from-space-dark to-gray-900">
+    <section id="roadmap" className="section-padding bg-gradient-to-b from-space-dark to-gray-900">
       <div className="container-max">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

@@ -36,7 +36,7 @@ const Solution = () => {
   ];
 
   return (
-    <section className="section-padding bg-gradient-to-b from-gray-900 to-space-dark">
+    <section id="solution" className="section-padding bg-gradient-to-b from-gray-900 to-space-dark">
       <div className="container-max">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -54,7 +54,7 @@ const Solution = () => {
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Left side - 3D Visualization */}
+          {/* Left side - Architecture Image */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -63,53 +63,11 @@ const Solution = () => {
             className="relative"
           >
             <div className="relative aspect-square bg-gradient-to-br from-purple-900/30 to-cyan-900/30 rounded-2xl overflow-hidden">
-              {/* Simulated 3D module */}
-              <div className="absolute inset-0 flex items-center justify-center">
-                <motion.div
-                  animate={{ 
-                    rotateY: [0, 360],
-                  }}
-                  transition={{ 
-                    duration: 20, 
-                    repeat: Infinity, 
-                    ease: "linear" 
-                  }}
-                  className="relative w-64 h-64"
-                >
-                  {/* Main cylinder */}
-                  <div className="absolute inset-0 bg-gradient-to-r from-gray-700 to-gray-600 rounded-full opacity-80 shadow-2xl">
-                    {/* LED lights simulation */}
-                    <div className="absolute inset-4 bg-gradient-to-r from-purple-500/40 to-pink-500/40 rounded-full animate-pulse"></div>
-                    
-                    {/* Transparent panels */}
-                    <div className="absolute top-8 left-8 right-8 bottom-8 border-2 border-cyan-400/50 rounded-full">
-                      {/* Plants simulation */}
-                      <div className="absolute inset-0 flex items-center justify-center">
-                        <div className="grid grid-cols-3 gap-2">
-                          {[...Array(9)].map((_, i) => (
-                            <motion.div
-                              key={i}
-                              animate={{ 
-                                scale: [1, 1.1, 1],
-                                opacity: [0.6, 1, 0.6] 
-                              }}
-                              transition={{ 
-                                duration: 2, 
-                                repeat: Infinity, 
-                                delay: i * 0.2 
-                              }}
-                              className="w-3 h-3 bg-green-400 rounded-full"
-                            />
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  
-                  {/* Earth in background */}
-                  <div className="absolute -z-10 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-to-br from-blue-600 to-green-500 rounded-full opacity-20 blur-sm"></div>
-                </motion.div>
-              </div>
+              <img
+                src="/images/vista.jpg"
+                alt="KAWSAYU orbital agriculture module technical visualization"
+                className="w-full h-full object-cover rounded-xl"
+              />
               
               {/* Floating data points */}
               {[...Array(6)].map((_, i) => (

@@ -42,7 +42,7 @@ const Team = () => {
   ];
 
   return (
-    <section className="section-padding bg-gradient-to-b from-gray-900 to-space-dark">
+    <section id="team" className="section-padding bg-gradient-to-b from-gray-900 to-space-dark">
       <div className="container-max">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

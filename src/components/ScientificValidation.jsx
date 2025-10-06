@@ -27,7 +27,7 @@ const ScientificValidation = () => {
         "Validación 6 especies vegetales",
         "Datos radiación cósmica integrados"
       ],
-      doi: "NASA-TM-2021-220456",
+      doi: "https://science.nasa.gov/mission/advanced-plant-habitat/",
       color: "border-neon-purple/50",
       bgColor: "bg-purple-500/5"
     },
@@ -66,17 +66,17 @@ const ScientificValidation = () => {
   ];
 
   return (
-    <section className="section-padding relative overflow-hidden">
+    <section id="validation" className="section-padding relative overflow-hidden">
       {/* Cosmic background with parallax */}
       <div className="absolute inset-0 bg-gradient-to-b from-space-dark via-purple-900/10 to-space-dark">
         <motion.div
-          animate={{ 
+          animate={{
             backgroundPosition: ['0% 0%', '100% 100%'],
           }}
-          transition={{ 
-            duration: 60, 
-            repeat: Infinity, 
-            ease: "linear" 
+          transition={{
+            duration: 60,
+            repeat: Infinity,
+            ease: "linear"
           }}
           className="absolute inset-0 opacity-20"
           style={{
@@ -172,7 +172,7 @@ const ScientificValidation = () => {
           <h3 className="text-2xl font-bold text-center text-white mb-8">
             Datos Técnicos Validados
           </h3>
-          
+
           <div className="grid md:grid-cols-3 gap-6">
             {additionalData.map((data, index) => (
               <motion.div
